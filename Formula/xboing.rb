@@ -15,18 +15,18 @@
 class Xboing < Formula
   desc "Classic breakout-style arcade game (1993, modernized for SDL2)"
   homepage "https://github.com/jmf-pobox/xboing-c"
-  url "https://github.com/jmf-pobox/xboing-c/archive/refs/tags/v2.5.0.tar.gz"
-  sha256 "82ce5abb6f39d5dc0124a82e848324fdb38b7b99172334a0ea23c546162a9cf9"
+  url "https://github.com/jmf-pobox/xboing-c/archive/refs/tags/v2.5.1.tar.gz"
+  sha256 "4580fc18c7064490eecf1c8e92223093040098669eca63e868f00bb5b83a882a"
   license "MIT"
 
-  # Prebuilt bottles built + verified by release.yml on the v2.5.0 tag
+  # Prebuilt bottles built + verified by release.yml on the v2.5.1 tag
   # (macOS arm64, Linux x86_64/aarch64). Unbottled platforms fall back to
   # the source build below automatically.
   bottle do
-    root_url "https://github.com/jmf-pobox/xboing-c/releases/download/v2.5.0"
-    sha256 cellar: "/home/linuxbrew/.linuxbrew/Cellar", arm64_linux: "42909c4e8bc6141057c33badd467e9ede8c8ddbe540170d0acd67983534d00c0"
-    sha256 cellar: "/opt/homebrew/Cellar", arm64_tahoe: "767689b9c8b0754d94164d37489a1bc695d89eb1617573d2a0ccebe0c4a7790c"
-    sha256 cellar: "/home/linuxbrew/.linuxbrew/Cellar", x86_64_linux: "94e570b4dedcbd6cecbb1998c955f460b27364d67a1e7e691eb3b9cb9c6dda5a"
+    root_url "https://github.com/jmf-pobox/xboing-c/releases/download/v2.5.1"
+    sha256 cellar: "/home/linuxbrew/.linuxbrew/Cellar", arm64_linux: "baf81add206136fe2c2d7266925e9a3818085ebcab0007758185bd22dd636976"
+    sha256 cellar: "/opt/homebrew/Cellar", arm64_tahoe: "87d21c637e82553676ad661295eec2b4dd2ff9ef322e78200be6c668e9f16408"
+    sha256 cellar: "/home/linuxbrew/.linuxbrew/Cellar", x86_64_linux: "fdca3f56eada43e16c26f852a90b351f96ea9c27d0206d40612ada446621ce4f"
   end
 
   head "https://github.com/jmf-pobox/xboing-c.git", branch: "master"
