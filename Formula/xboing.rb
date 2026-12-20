@@ -15,18 +15,20 @@
 class Xboing < Formula
   desc "Classic breakout-style arcade game (1993, modernized for SDL2)"
   homepage "https://github.com/jmf-pobox/xboing-c"
-  url "https://github.com/jmf-pobox/xboing-c/archive/refs/tags/v2.5.1.tar.gz"
-  sha256 "4580fc18c7064490eecf1c8e92223093040098669eca63e868f00bb5b83a882a"
+  url "https://github.com/jmf-pobox/xboing-c/archive/refs/tags/v2.5.2.tar.gz"
+  sha256 "0ff9c22c1e36813287349c3cb0a87c0cc35def18c534b4638e793b47bec5f032"
   license "MIT"
 
-  # Prebuilt bottles built + verified by release.yml on the v2.5.1 tag
+  # Prebuilt bottles built + verified by release.yml on the v2.5.2 tag
   # (macOS arm64, Linux x86_64/aarch64). Unbottled platforms fall back to
   # the source build below automatically.
   bottle do
-    root_url "https://github.com/jmf-pobox/xboing-c/releases/download/v2.5.1"
-    sha256 cellar: "/home/linuxbrew/.linuxbrew/Cellar", arm64_linux: "baf81add206136fe2c2d7266925e9a3818085ebcab0007758185bd22dd636976"
-    sha256 cellar: "/opt/homebrew/Cellar", arm64_tahoe: "87d21c637e82553676ad661295eec2b4dd2ff9ef322e78200be6c668e9f16408"
-    sha256 cellar: "/home/linuxbrew/.linuxbrew/Cellar", x86_64_linux: "fdca3f56eada43e16c26f852a90b351f96ea9c27d0206d40612ada446621ce4f"
+    root_url "https://github.com/jmf-pobox/xboing-c/releases/download/v2.5.2"
+    sha256 cellar: "/opt/homebrew/Cellar", arm64_golden_gate: "5043f99267520f96429d927d5c3270d3bcddf1de50217bb3ad4ed96bd1a017ab"
+    sha256 cellar: "/home/linuxbrew/.linuxbrew/Cellar", arm64_linux: "d2f26737a319c0f41cc004c95c83c878148c22a34b7e014c5c04a9c40a254d77"
+    sha256 cellar: "/opt/homebrew/Cellar", arm64_sequoia: "3673fafff214bb6896f048d55a84a5047b716d5d99e219700c793980f94b17f1"
+    sha256 cellar: "/opt/homebrew/Cellar", arm64_tahoe: "fab1cb9d460594164fecce77dc83ac993f91bceb0204553ad358c7a261d0b85d"
+    sha256 cellar: "/home/linuxbrew/.linuxbrew/Cellar", x86_64_linux: "f8dfe941605c0b68d85d25d4016b02659beef89d2976c0538fb6693ff1f79ca7"
   end
 
   head "https://github.com/jmf-pobox/xboing-c.git", branch: "master"
